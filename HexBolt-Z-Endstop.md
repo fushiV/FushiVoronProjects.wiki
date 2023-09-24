@@ -7,11 +7,18 @@ Print the parts with standard Voron part settings except go down to a 0.1mm laye
 
 You will need:
 > * 1 - M4 hex head bolt 20mm to 35mm (25mm worked for my ldo PCB endstop)
-> * 1 - Spring 
-> * Sand paper (anything above 120 grit works but I like 400)
+> * 1 - Spring (any thin wire spring, cut to appropiate size) 
+> * Sand paper (anything above 120 grit works but I like 400 for the ABS and 80,120,400,1000 for the screw)
+
+
+
+I was able to find somesprings at the hardware store but this kit works too.
+https://www.amazon.com/dp/B08KD5Q2P7?ref=ppx_yo2ov_dt_b_product_details&th=1
+
 
 
 ASSEMBELY
 > * PRINT PARTS AT A 0.1mm layer hight.
 > * Lightly sand sides of Nut as needed for a smooth fit in spacer.
+> * Sand head to remove any stamped markings.
 > * Assemble as pictured and replace old Z endstop idler and pin.
